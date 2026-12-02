@@ -8,6 +8,8 @@
         <PublishAot>true</PublishAot>
         <InvariantGlobalization>false</InvariantGlobalization>
         <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+        <!-- The SDK's built-in Git reader does not yet support SHA-256 repositories. -->
+        <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
     </PropertyGroup>
 
 </Project>

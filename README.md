@@ -1,3 +1,4 @@
+<!--suppress HtmlDeprecatedAttribute -->
 <p align="center">
   <img src="VERA_Logo.svg" alt="VERA Engine" width="300"/>
 </p>
@@ -67,13 +68,13 @@ VERA is in its earliest stage. The engine host, `Vera.Domus`, boots cleanly and 
 To build and run:
 
 ```bash
-dotnet run --project Vera.Domus
+dotnet run --project Engine/Vera.Domus
 ```
 
 To publish a native binary (requires `clang` and `zlib`):
 
 ```bash
-dotnet publish Vera.Domus -c Release -r linux-x64
+dotnet publish Engine/Vera.Domus -c Release -r linux-x64
 ```
 
 ---
@@ -84,13 +85,13 @@ Technical documentation is maintained in the `/Documentation` folder of this rep
 
 ---
 
-## License & Ownership
+## Licence & Ownership
 
 **Initiated by:** Era Digital  
-**© 2026 Era Digital. Public - Under License.**  
-Licensed under the **European Union Public Licence v1.2 (EUPL-1.2)**. Anyone may use, study, modify, and distribute VERA. Any modified version that is distributed, or offered to others as a network service, remains open under the same license. Improvements return to the public.
+**© 2026 Era Digital. Public - Under Licence.**  
+Licensed under the **European Union Public Licence v1.2 (EUPL-1.2)**. Anyone may use, study, modify, and distribute VERA. Any modified version that is distributed, or offered to others as a network service, remains open under the same licence. Improvements return to the public.
 
-The English license text is found in [`LICENSE`](LICENSE). The Dutch text, of equal legal value, is found in [`LICENTIE`](LICENTIE).
+The English licence text is found in [`LICENSE`](LICENSE). The Dutch text, of equal legal value, is found in [`LICENTIE`](LICENTIE).
 
 > *"Vertrouwen wordt niet gegeven.*  
 > *Het wordt bewezen."*
