@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# Rider / JetBrains (team-shared settings live in *.sln.DotSettings)
+.idea/
+*.DotSettings.user
+
+# User-specific files
+*.user
+*.suo
+
+# Operating system files
+.DS_Store
+Thumbs.db
