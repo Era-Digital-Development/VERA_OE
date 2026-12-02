@@ -57,7 +57,7 @@ Zero trust is not a feature but the starting point. Every workstation proves its
 | **Workstation identity** | TPM-bound keys with mandatory attestation |
 | **Namespaces** | `Vera.<Module>` |
 | **Localisation** | i18n-prepared from day one |
-| **License** | EUPL-1.2 |
+| **Licence** | EUPL-1.2 |
 
 ---
 
@@ -81,7 +81,7 @@ dotnet publish Engine/Vera.Domus -c Release -r linux-x64
 
 ## Documentation
 
-Technical documentation is maintained in the `/Documentation` folder of this repository, following the Era Digital documentation system. All documents are in English and follow the `ED-VERA-[SUB]-[NNN]` reference format.
+Technical documentation is maintained in the `/Documentation` folder of this repository, following the Era Digital documentation system. All documents are in English and follow the `ED-[MAIN]-[SUB]-[NNN]` reference format.
 
 ---
 
@@ -91,7 +91,7 @@ Technical documentation is maintained in the `/Documentation` folder of this rep
 **© 2026 Era Digital. Public - Under Licence.**  
 Licensed under the **European Union Public Licence v1.2 (EUPL-1.2)**. Anyone may use, study, modify, and distribute VERA. Any modified version that is distributed, or offered to others as a network service, remains open under the same licence. Improvements return to the public.
 
-The English licence text is found in [`LICENSE`](LICENSE). The Dutch text, of equal legal value, is found in [`LICENTIE`](LICENTIE).
+The licence is found in [`LICENSE`](LICENSE). The Dutch version, of equal legal value, is found in [`LICENTIE`](LICENTIE).
 
 > *"Vertrouwen wordt niet gegeven.*  
 > *Het wordt bewezen."*
@@ -101,4 +101,4 @@ The English licence text is found in [`LICENSE`](LICENSE). The Dutch text, of eq
 
 ---
 
-<p align="center"><sub>© Era Digital 2026 | Eric Slangen | Public - Under License | ED-VERA-RDME-001 | Version 0.1</sub></p>
+<p align="center"><sub>© 2026 Era Digital | Eric Slangen | Public - Under Licence | ED-VERA-RDME-001 | Version 0.1</sub></p>
